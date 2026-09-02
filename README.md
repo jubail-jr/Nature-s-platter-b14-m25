@@ -1,56 +1,67 @@
 # 🥗 Nature's Platter
 
-A modern and responsive organic food website designed and developed using **HTML5 and Tailwind CSS**.
+A modern and responsive organic food website built with **HTML5 and Tailwind CSS**. The project focuses on creating a clean, attractive, and responsive user interface for an organic food brand.
 
-🌐 **Live Demo:**
-https://jubail-dev.github.io/Nature-s-platter-b14-m25/
+## 📸 Project Preview
 
----
+![Nature's Platter Preview](./assets/nature-platter-preview.png)
 
 ## ✨ Features
 
 * 📱 Fully responsive design
-* 🥗 Modern organic food website
-* 🎨 Clean and attractive user interface
-* 💚 Fresh and nature-inspired design
-* 📐 Responsive layout using Tailwind CSS
+* 🥗 Modern organic food-themed interface
+* 🎨 Clean and user-friendly UI
+* 📐 Responsive layouts using Tailwind CSS
 * 🖼️ Custom images and visual assets
-* 💻 Optimized for different screen sizes
-
----
+* 🛒 Product and offer sections
+* 🚚 Delivery/service section
+* 📱 Responsive navigation and footer
 
 ## 🛠️ Technologies Used
 
-* HTML5
-* Tailwind CSS
-* CSS
+* **HTML5**
+* **Tailwind CSS**
+* **CSS**
 
----
+## 📦 Dependencies
+
+This project does not require any external JavaScript packages or npm dependencies.
+
+The project mainly uses:
+
+* Tailwind CSS
+* Local image assets
+* HTML5
 
 ## 🎨 Design
 
 The website design was created in **Figma** before development.
 
-**Design File:** `Nature's Platter.fig`
+**Figma File:** `Nature's Platter.fig`
 
----
+## 🚀 Run Locally
 
-## 📸 Project Preview
+### 1. Clone the repository
 
-### 🌿 Nature's Platter
+```bash
+git clone https://github.com/jubail-dev/Nature-s-platter-b14-m25.git
+```
 
-> A responsive organic food website with a clean and modern user interface.
+### 2. Open the project
 
----
+```bash
+cd Nature-s-platter-b14-m25
+```
 
-## 🚀 Live Demo
+### 3. Run the website
 
-Check out the live website:
+Open `index.html` in your browser.
 
-👉 **Nature's Platter**
-https://jubail-dev.github.io/Nature-s-platter-b14-m25/
+For the best development experience, you can use **Live Server** in VS Code.
 
----
+## 🌐 Live Demo
+
+👉 [**View Nature's Platter Live**](https://jubail-dev.github.io/Nature-s-platter-b14-m25/)
 
 ## 📂 Project Structure
 
@@ -66,20 +77,16 @@ Nature-s-platter-b14-m25/
 └── README.md
 ```
 
----
+## 🎯 Project Purpose
 
-## 🎯 Purpose of the Project
-
-This project was created to practice and improve:
+This project was developed to practice and demonstrate:
 
 * HTML5
 * Tailwind CSS
 * Responsive Web Design
 * Flexbox & Grid
-* Modern UI Design
-* Converting a Figma design into a responsive website
-
----
+* Figma to HTML implementation
+* Modern UI development
 
 ## 👨‍💻 Author
 
@@ -87,12 +94,9 @@ This project was created to practice and improve:
 
 **Aspiring MERN Stack Developer**
 
-🔗 GitHub:
-https://github.com/jubail-dev
+* GitHub: https://github.com/jubail-dev
+* LinkedIn: https://www.linkedin.com/in/jubail-dev/
 
-🔗 LinkedIn:
-https://www.linkedin.com/in/jubail-dev/
+## ⭐ Support
 
----
-
-⭐ If you like this project, feel free to give it a **star**!
+If you like this project, consider giving it a ⭐ on GitHub!
